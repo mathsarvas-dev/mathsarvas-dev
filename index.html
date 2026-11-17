@@ -163,33 +163,36 @@ const SKILLS = [
 ];
 
 const EXP = [
-  ["Mar/2026 — atual", "Analista de Desenvolvimento de Sistemas", "Hubble HR Systems", "ATIVO", [
-    "ai: recomendação de vagas por embeddings (Bedrock + pgvector), até 3 currículos por candidato e perfil ideal com filtros",
-    "ai: extração de currículos em PDF com modelos Claude e roteador que alterna modelos quando a cota esgota",
-    "arch: módulo completo de helpdesk, central de ajuda, base de conhecimento e relatórios semanais para gestores",
-    "ops: AWS com EC2, ECS, ECR, RDS, S3 e IAM, load balancer, target groups, ambientes beta e produção, logs no CloudWatch e telemetria no New Relic",
-    "web: site da empresa e landing page de mídia paga feitos por mim, com SEO e GEO (buscas orgânicas e por IA), Google Analytics e Microsoft Clarity",
-    "bi: coleta de eventos de produto e dashboard de experiência e produto, com uso de funcionalidades e comportamento dos clientes",
-    "ci: workflows de deploy no GitHub Actions, docs automáticas (OpenAPI, TypeDoc, JSDoc, Storybook) e testes unitários, de integração e de performance",
-    "int: agenda Microsoft e Google via API (agendar, ler e exibir) e publicação no Google Jobs",
-    "dev: React, CSS Modules, Tailwind, Docker, skills de IA para o time, atendimento a clientes e debug até a causa raiz"]],
+  ["Mar/2026 — atual", "Analista de Desenvolvimento de Software", "Hubble HR Systems", "ATIVO", [
+    "arch: helpdesk próprio construído sozinho, no lugar do Zendesk: contexto do ticket, logs no New Relic, ID de gravação de tela, tickets por e-mail e regras de automação",
+    "ops: toda a infraestrutura na AWS (load balancer, ECS, ECR, front no S3, RDS, secrets e IAM) com Docker, beta e produção, logs no CloudWatch e telemetria no New Relic",
+    "ai: recomendação de vagas por embeddings (pgvector), até 3 currículos por candidato e perfil ideal com filtros; extração de currículos em PDF com Claude no Bedrock e roteador de modelos",
+    "web: landing page de mídia paga e depois o site completo, do design ao código, com SEO e GEO, Google Analytics, Microsoft Clarity, leads direto no pipeline do RD Station e API de vagas recentes",
+    "bi: eventos de produto no front-end e dashboard avançado de assinaturas, uso de funcionalidades e comportamento por cliente",
+    "ci: GitHub Actions, testes unitários, de integração e de performance, documentação automática (Swagger, Zod, TypeDoc, JSDoc, Storybook) e varredura de código duplicado e sem uso",
+    "dev: PostgreSQL, Drizzle, React, Tailwind, Zod e Better Auth, com Scrum, SOLID e clean code; portal do candidato e refatoração do design B2C",
+    "int: agenda Microsoft e Google via API e publicação no Google Jobs; skills de IA para o time"]],
   ["Ago/2025 — Mar/2026", "Analista de Suporte", "Grupo Hub", "CONCLUÍDO", [
-    "ops: preparação de máquinas para admissão e desligamento, com pacotes iniciais e aplicativos",
-    "ops: cadastros e acessos às ferramentas, controlados em planilhas Excel",
-    "admin: Google Workspace, com criação e remoção de usuários e e-mails, backup e controles administrativos"]],
+    "ops: preparação, instalação e reset de máquinas, e problemas de software à distância (câmera, microfone, drivers)",
+    "admin: licenças, planilhas e controle de quem estava com cada notebook",
+    "admin: Google Workspace, com criação e remoção de usuários e e-mails, backup e controles administrativos",
+    "carreira: após cerca de 3 meses, mudei para a equipe da Hubble, onde passei a desenvolver"]],
 ];
 
 const PROJECTS = [
-  { id: "01", name: "Mangr — finanças para casais", status: "Em desenvolvimento", tech: "Expo, Bun, Hono, PostgreSQL, Drizzle ORM, better-auth, pg-boss, Groq",
+  { id: "01", name: "Find for You — busca de vagas com IA", status: "Em desenvolvimento", tech: "Python, FastAPI, PostgreSQL, pgvector, bge-m3, Next.js, TypeScript, Docker, Groq",
+    desc: "Ferramenta que transforma o meu perfil em embeddings, coleta vagas de ATS e feeds públicos, filtra, ordena por similaridade e prepara a candidatura. O envio é sempre meu.",
+    log: ["ai: embeddings locais (bge-m3, 1024 dimensões) e similaridade em SQL com pgvector", "arch: funil — filtros duros no SQL, vetor e só então o LLM, que dá nota, justificativa e lacunas", "sec: cliente HTTP seguro, respeito a termos de uso e robots.txt, conectores isolados", "ai: validador que rejeita no currículo qualquer linha sem origem no perfil", "docs: README, decisões, specs e roadmap em github.com/mathsarvas-dev/find-for-you"] },
+  { id: "02", name: "Mangr — finanças para casais", status: "Em desenvolvimento", tech: "Expo, Bun, Hono, PostgreSQL, Drizzle ORM, better-auth, pg-boss, Groq",
     desc: "App financeiro com modo Individual e modo Casal. Lançamentos entram por texto, áudio ou comprovante, a IA estrutura os dados e a pessoa confirma.",
     log: ["db: valores em centavos inteiros, migrations versionadas e soft delete", "arch: individual → casal sem migrar dados (scope personal | shared)", "ops: fila em cima do Postgres (pg-boss), sem Redis", "docs: arquitetura pública em github.com/mathsarvas-dev/mangr"] },
-  { id: "02", name: "Integra Teens — CRM de ministério", status: "Em evolução", tech: "Next.js 15, React 19, Prisma, PostgreSQL 17, better-auth, Docker, Caddy",
+  { id: "03", name: "Integra Teens — CRM de ministério", status: "Em evolução", tech: "Next.js 15, React 19, Prisma, PostgreSQL 17, better-auth, Docker, Caddy",
     desc: "CRM do ministério de adolescentes: acompanha cada visitante até virar membro, mostra onde as pessoas se perdem no funil e organiza líderes em um organograma.",
     log: ["sec: autorização por papel no servidor (middleware, layout, páginas e todas as actions)", "ops: trilha de auditoria de cada criação, edição e movimentação", "ops: Docker com build standalone, HTTPS automático via Caddy", "db: migração de SQLite para Postgres por script, sem perder usuários"] },
-  { id: "03", name: "Sistema de inscrição — Acampamento TeensIBP", status: "Completo", tech: "Bun, React, Vite, Hono, PostgreSQL, Drizzle ORM, better-auth, Brevo, Docker",
+  { id: "04", name: "Sistema de inscrição — Acampamento TeensIBP", status: "Completo", tech: "Bun, React, Vite, Hono, PostgreSQL, Drizzle ORM, better-auth, Brevo, Docker",
     desc: "Sistema digital completo de inscrição para o acampamento do ministério de adolescentes da Igreja Bíblica da Paz, do schema do banco ao deploy.",
     log: ["ux: formulário multi-etapas com rascunho persistido (localStorage)", "ops: audit log e controle de pagamentos com parcelas via Pix", "ops: abertura e fechamento das inscrições por toggle", "ops: fila escalonada de e-mails via Brevo (limite diário)", "docs: decisões de arquitetura registradas em markdown"] },
-  { id: "04", name: "Cloud foundation — Oracle OCI", status: "Em produção", tech: "Oracle Cloud (Ampere A1), Docker, Caddy, GitHub Actions, GHCR, Cloudflare",
+  { id: "05", name: "Cloud foundation — Oracle OCI", status: "Em produção", tech: "Oracle Cloud (Ampere A1), Docker, Caddy, GitHub Actions, GHCR, Cloudflare",
     desc: "Infraestrutura própria que publica os sistemas acima dentro do plano Always Free: VM ARM provisionada por script, containers, HTTPS automático e backup.",
     log: ["ops: script OCI CLI que tenta até haver capacidade na região", "ops: cloud-init com Docker, firewall, fuso e swap", "ci: imagens publicadas no GHCR por GitHub Actions e SSH deploy", "docs: github.com/mathsarvas-dev/cloud-foundation"] },
 ];
