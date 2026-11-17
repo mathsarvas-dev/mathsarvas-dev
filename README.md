@@ -6,13 +6,13 @@
 
 <img src="assets/sobre.svg" alt="Sobre: comecei no suporte, olhando o problema de quem usa o sistema. Hoje escrevo o sistema, do schema do banco ao deploy." width="100%">
 
-<img src="assets/trajetoria.svg" alt="Trajetória: Analista de Desenvolvimento de Software na Hubble HR Systems desde mar/2026 (helpdesk próprio no lugar do Zendesk, AWS, IA com Bedrock e pgvector, site com SEO e analytics, BI, CI/CD). Antes, Analista de Suporte no Grupo Hub." width="100%">
+<img src="assets/trajetoria.svg" alt="Trajetória: Analista de Desenvolvimento de Software na Hubble HR Systems desde mar/2026 (helpdesk próprio no lugar do Zendesk, infraestrutura na AWS, IA com Bedrock e pgvector, site da empresa, dashboard de produto, CI/CD). Antes, Analista de Suporte no Grupo Hub." width="100%">
 
 <img src="assets/skills.svg" alt="Skills: TypeScript, JavaScript, React, Next.js, Bun, Node.js, Hono, PostgreSQL, pgvector, Amazon Bedrock, Claude, AWS, Oracle Cloud, Docker, CloudWatch, New Relic, Google Analytics, Microsoft Clarity, SEO, BI, testes automatizados." width="100%">
 
 <img src="assets/projetos.svg" alt="Projetos" width="100%">
 
-<a href="https://github.com/mathsarvas-dev/find-for-you"><img src="assets/find.svg" alt="Find for You: busca de vagas com perfil vetorizado e IA" width="49%"></a>
+<a href="https://github.com/mathsarvas-dev/find-for-you"><img src="assets/find.svg" alt="Find for You: busca de vagas com embeddings. Python, FastAPI, pgvector e Next.js" width="100%"></a>
 
 <a href="https://github.com/mathsarvas-dev/mangr"><img src="assets/mangr.svg" alt="Mangr: finanças para casais com lançamentos por IA" width="49%"></a>
 <a href="https://github.com/mathsarvas-dev/cloud-foundation"><img src="assets/cloud.svg" alt="Cloud foundation: infraestrutura na Oracle Cloud" width="49%"></a>

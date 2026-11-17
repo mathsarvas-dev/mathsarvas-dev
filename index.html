@@ -158,43 +158,43 @@ const SKILLS = [
   ["docs e ci/cd", "OpenAPI/Swagger, TypeDoc, JSDoc, GitHub Actions"],
   ["web e dados", "Google Analytics, Microsoft Clarity, SEO e GEO, BI, análise de eventos de produto"],
   ["integrações", "Microsoft e Google (agenda), Google Jobs"],
-  ["arquitetura", "Full stack ponta a ponta: schema, API, UI, deploy e decisões documentadas"],
+  ["arquitetura", "Do banco de dados ao deploy, com as decisões documentadas"],
   ["formação", "ADS no Mackenzie (2028) · Rocketseat: Full Stack e Java"],
 ];
 
 const EXP = [
   ["Mar/2026 — atual", "Analista de Desenvolvimento de Software", "Hubble HR Systems", "ATIVO", [
-    "arch: helpdesk próprio construído sozinho, no lugar do Zendesk: contexto do ticket, logs no New Relic, ID de gravação de tela, tickets por e-mail e regras de automação",
-    "ops: toda a infraestrutura na AWS (load balancer, ECS, ECR, front no S3, RDS, secrets e IAM) com Docker, beta e produção, logs no CloudWatch e telemetria no New Relic",
-    "ai: recomendação de vagas por embeddings (pgvector), até 3 currículos por candidato e perfil ideal com filtros; extração de currículos em PDF com Claude no Bedrock e roteador de modelos",
-    "web: landing page de mídia paga e depois o site completo, do design ao código, com SEO e GEO, Google Analytics, Microsoft Clarity, leads direto no pipeline do RD Station e API de vagas recentes",
-    "bi: eventos de produto no front-end e dashboard avançado de assinaturas, uso de funcionalidades e comportamento por cliente",
-    "ci: GitHub Actions, testes unitários, de integração e de performance, documentação automática (Swagger, Zod, TypeDoc, JSDoc, Storybook) e varredura de código duplicado e sem uso",
-    "dev: PostgreSQL, Drizzle, React, Tailwind, Zod e Better Auth, com Scrum, SOLID e clean code; portal do candidato e refatoração do design B2C",
-    "int: agenda Microsoft e Google via API e publicação no Google Jobs; skills de IA para o time"]],
+    "helpdesk: construí a plataforma de suporte da empresa, que substituiu o Zendesk. Mostra o contexto de cada chamado, abre tickets a partir de um e-mail e tem regras de automação",
+    "infra: AWS (ECS, S3, RDS, load balancer) com Docker, em ambientes de beta e produção, com logs no CloudWatch e New Relic",
+    "ia: recomendação de vagas com embeddings no PostgreSQL (pgvector) e leitura de currículos em PDF com Claude, pelo Amazon Bedrock",
+    "site: fiz o site da empresa, do design ao código, com SEO, Google Analytics, Clarity e integração com o RD Station",
+    "dados: eventos de produto e um dashboard para a equipe acompanhar o uso da plataforma",
+    "qualidade: GitHub Actions, testes automatizados e documentação gerada a partir do código",
+    "dia a dia: React, Tailwind, Drizzle e PostgreSQL, em sprints de duas semanas",
+    "integrações: agenda Microsoft e Google e publicação de vagas no Google Jobs"]],
   ["Ago/2025 — Mar/2026", "Analista de Suporte", "Grupo Hub", "CONCLUÍDO", [
-    "ops: preparação, instalação e reset de máquinas, e problemas de software à distância (câmera, microfone, drivers)",
-    "admin: licenças, planilhas e controle de quem estava com cada notebook",
-    "admin: Google Workspace, com criação e remoção de usuários e e-mails, backup e controles administrativos",
-    "carreira: em nov/2025, após cerca de 3 meses, passei a desenvolver (front-end básico na plataforma Data2) e mudei oficialmente de cargo em mar/2026"]],
+    "suporte: preparação e instalação de equipamentos para novos colaboradores, com acesso às ferramentas da empresa",
+    "administração: controle de licenças e do parque de notebooks, em planilhas",
+    "google workspace: usuários, e-mails e backups",
+    "desenvolvimento: a partir de nov/2025 passei a desenvolver na plataforma Data2, em paralelo ao suporte"]],
 ];
 
 const PROJECTS = [
-  { id: "01", name: "Find for You — busca de vagas com IA", status: "Em desenvolvimento", tech: "Python, FastAPI, PostgreSQL, pgvector, bge-m3, Next.js, TypeScript, Docker, Groq",
-    desc: "Ferramenta que transforma o meu perfil em embeddings, coleta vagas de ATS e feeds públicos, filtra, ordena por similaridade e prepara a candidatura. O envio é sempre meu.",
-    log: ["ai: embeddings locais (bge-m3, 1024 dimensões) e similaridade em SQL com pgvector", "arch: funil — filtros duros no SQL, vetor e só então o LLM, que dá nota, justificativa e lacunas", "sec: cliente HTTP seguro, respeito a termos de uso e robots.txt, conectores isolados", "ai: validador que rejeita no currículo qualquer linha sem origem no perfil", "docs: README, decisões, specs e roadmap em github.com/mathsarvas-dev/find-for-you"] },
+  { id: "01", name: "Find for You — busca de vagas", status: "Em desenvolvimento", tech: "Python, FastAPI, PostgreSQL, pgvector, bge-m3, Next.js, TypeScript, Docker",
+    desc: "Ferramenta que parte do meu perfil, busca vagas em várias fontes e mostra as que mais combinam, com a nota e o motivo. Eu mesmo envio as candidaturas.",
+    log: ["ia: embeddings rodando localmente (bge-m3) e busca por similaridade no PostgreSQL com pgvector", "funil: filtros no SQL primeiro, vetores depois, e o LLM só nas vagas que sobraram", "fontes: Greenhouse, Lever, Ashby e outras, respeitando os termos de uso de cada site", "currículo: cada frase gerada precisa existir no meu perfil, para a IA não inventar nada", "docs: README e decisões em github.com/mathsarvas-dev/find-for-you"] },
   { id: "02", name: "Mangr — finanças para casais", status: "Em desenvolvimento", tech: "Expo, Bun, Hono, PostgreSQL, Drizzle ORM, better-auth, pg-boss, Groq",
     desc: "App financeiro com modo Individual e modo Casal. Lançamentos entram por texto, áudio ou comprovante, a IA estrutura os dados e a pessoa confirma.",
     log: ["db: valores em centavos inteiros, migrations versionadas e soft delete", "arch: individual → casal sem migrar dados (scope personal | shared)", "ops: fila em cima do Postgres (pg-boss), sem Redis", "docs: arquitetura pública em github.com/mathsarvas-dev/mangr"] },
   { id: "03", name: "Integra Teens — CRM de ministério", status: "Em evolução", tech: "Next.js 15, React 19, Prisma, PostgreSQL 17, better-auth, Docker, Caddy",
-    desc: "CRM do ministério de adolescentes: acompanha cada visitante até virar membro, mostra onde as pessoas se perdem no funil e organiza líderes em um organograma.",
-    log: ["sec: autorização por papel no servidor (middleware, layout, páginas e todas as actions)", "ops: trilha de auditoria de cada criação, edição e movimentação", "ops: Docker com build standalone, HTTPS automático via Caddy", "db: migração de SQLite para Postgres por script, sem perder usuários"] },
+    desc: "CRM do ministério de adolescentes: acompanha cada visitante até virar membro, mostra onde as pessoas saem do funil e organiza os líderes em um organograma.",
+    log: ["acesso: permissões por papel validadas no servidor", "auditoria: registro de cada criação, edição e movimentação", "deploy: Docker e HTTPS automático com Caddy", "banco: migração de SQLite para PostgreSQL por script, sem perder usuários"] },
   { id: "04", name: "Sistema de inscrição — Acampamento TeensIBP", status: "Completo", tech: "Bun, React, Vite, Hono, PostgreSQL, Drizzle ORM, better-auth, Brevo, Docker",
-    desc: "Sistema digital completo de inscrição para o acampamento do ministério de adolescentes da Igreja Bíblica da Paz, do schema do banco ao deploy.",
-    log: ["ux: formulário multi-etapas com rascunho persistido (localStorage)", "ops: audit log e controle de pagamentos com parcelas via Pix", "ops: abertura e fechamento das inscrições por toggle", "ops: fila escalonada de e-mails via Brevo (limite diário)", "docs: decisões de arquitetura registradas em markdown"] },
+    desc: "Sistema de inscrição do acampamento do ministério de adolescentes da Igreja Bíblica da Paz, do banco de dados ao deploy.",
+    log: ["formulário: várias etapas, com rascunho salvo no navegador", "pagamentos: controle de parcelas via Pix e registro de alterações", "inscrições: abertura e fechamento pelo painel", "e-mails: envio em fila pela Brevo, respeitando o limite diário", "docs: decisões de arquitetura registradas em markdown"] },
   { id: "05", name: "Cloud foundation — Oracle OCI", status: "Em produção", tech: "Oracle Cloud (Ampere A1), Docker, Caddy, GitHub Actions, GHCR, Cloudflare",
-    desc: "Infraestrutura própria que publica os sistemas acima dentro do plano Always Free: VM ARM provisionada por script, containers, HTTPS automático e backup.",
-    log: ["ops: script OCI CLI que tenta até haver capacidade na região", "ops: cloud-init com Docker, firewall, fuso e swap", "ci: imagens publicadas no GHCR por GitHub Actions e SSH deploy", "docs: github.com/mathsarvas-dev/cloud-foundation"] },
+    desc: "Infraestrutura própria que hospeda os projetos acima no plano gratuito da Oracle: VM ARM criada por script, containers, HTTPS automático e backup.",
+    log: ["provisionamento: script com a OCI CLI que tenta criar a VM até haver capacidade na região", "configuração: cloud-init com Docker, firewall e swap", "deploy: imagens no GHCR pelo GitHub Actions e atualização por SSH", "docs: github.com/mathsarvas-dev/cloud-foundation"] },
 ];
 
 function Nav() {
@@ -226,7 +226,7 @@ function Hero() {
             <Decode text="Engenharia" /><br /><Decode text="de ponta a ponta." delay={150} />
           </h1>
           <Reveal delay={0.3} className="mt-8 max-w-xl">
-            <p className="text-lg text-[#bdbdbd]">Matheus Mosconi Sarvas. Analista de Desenvolvimento de Sistemas na Hubble HR Systems. Full stack TypeScript, IA aplicada e cloud, construindo software que serve pessoas.</p>
+            <p className="text-lg text-[#bdbdbd]">Matheus Mosconi Sarvas. Desenvolvedor full stack na Hubble HR Systems, com TypeScript, IA e cloud.</p>
             <div className="mono text-xs mt-6 flex flex-wrap gap-3">
               <a href="#projetos" className="px-4 py-2 bg-white text-black rounded-sm hover:bg-[#d8d8d8] transition-colors">ver_projetos →</a>
               <a href="#contato" className="px-4 py-2 border border-white/20 rounded-sm hover:border-white/60 transition-colors">contato</a>
@@ -244,7 +244,7 @@ function About() {
       <SectionHead idx="01" title="Sobre / Skills" meta="README.md" />
       <div className="grid md:grid-cols-[1fr_1.4fr] gap-10">
         <Reveal>
-          <p className="text-xl text-[#d0d0d0] leading-relaxed">Comecei no suporte, entendendo problemas reais de quem usa o sistema. Hoje desenvolvo software na Hubble, do front-end à infraestrutura na AWS, com IA aplicada à plataforma, e levo esse olhar para tudo que construo.</p>
+          <p className="text-xl text-[#d0d0d0] leading-relaxed">Comecei no suporte de TI, lidando com os problemas de quem usa o sistema. Hoje desenvolvo software na Hubble, do front-end à infraestrutura na AWS, e levo esse olhar para o que construo.</p>
           <p className="mono text-xs text-[#8a8a8a] mt-6">// decisões, não strings.</p>
         </Reveal>
         <Reveal delay={0.1}>
@@ -300,7 +300,7 @@ function Projects() {
           </Reveal>
         ))}
       </div>
-      <p className="mono text-xs text-[#555] mt-6">// projetos 02 e 03: ministério TeensIBP · Igreja Bíblica da Paz · código privado, estudo de caso</p>
+      <p className="mono text-xs text-[#555] mt-6">// projetos 03 e 04: ministério TeensIBP · Igreja Bíblica da Paz · código privado, estudo de caso</p>
     </section>
   );
 }
