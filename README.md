@@ -37,6 +37,7 @@ Também uso Hono, Drizzle, Zod, Better Auth, pgvector, Amazon Bedrock, Claude, O
 ### Hubble HR Systems · Analista de Desenvolvimento de Software
 *mar/2026 até hoje*
 
+- Criei um agente que avalia entrevistas. Ele lê a transcrição, acha o trecho que responde a cada pergunta, diz se atende, atende em parte ou não atende e dá a nota, sempre igual para a mesma entrevista. O recrutador revisa e corrige. Treinei em PyTorch, converti para ONNX e roda em AWS Lambda.
 - Construí a plataforma de suporte da empresa, que substituiu o Zendesk. Ela mostra o contexto de cada chamado, abre tickets a partir de um e-mail e tem regras de automação.
 - Cuido da infraestrutura na AWS (ECS, S3, RDS, load balancer) com Docker, em ambientes de beta e produção, com logs no CloudWatch e New Relic.
 - Criei um sistema de recomendação de vagas com embeddings no PostgreSQL (pgvector) e a leitura de currículos em PDF com Claude, pelo Amazon Bedrock.
@@ -59,7 +60,7 @@ Também uso Hono, Drizzle, Zod, Better Auth, pgvector, Amazon Bedrock, Claude, O
 ## Projetos
 
 ### [Find for You](https://github.com/mathsarvas-dev/find-for-you)
-Ferramenta de busca de vagas que parte do meu perfil. Ela transforma minhas experiências em embeddings, coleta vagas de várias fontes, filtra, ordena por similaridade e explica a nota de cada vaga. O currículo gerado só usa o que está no meu perfil.
+Nasceu porque eu lia cem vagas para servir para três. Transforma minhas experiências em embeddings, coleta vagas de várias fontes, filtra e dá uma nota com os motivos abertos. Quando eu peço, a IA explica a vaga e lista o que falta. O currículo gerado só usa o que está no meu perfil.
 *Python, FastAPI, PostgreSQL, pgvector, bge-m3, Next.js, TypeScript, Docker*
 
 ### [Mangr](https://github.com/mathsarvas-dev/mangr)
@@ -71,12 +72,24 @@ A infraestrutura que hospeda meus projetos no plano gratuito da Oracle Cloud: VM
 *Oracle Cloud, Docker, Caddy, GitHub Actions, GHCR*
 
 ### Integra Teens
-CRM de um ministério de adolescentes: acompanha cada visitante até virar membro, organiza os líderes em um organograma, controla acessos por papel e registra tudo em uma trilha de auditoria. Código privado.
+CRM de um ministério de adolescentes: acompanha cada visitante até virar membro, organiza os líderes em um organograma, controla acessos por papel e registra tudo em uma trilha de auditoria. Surgiu para mostrar em que etapa os visitantes deixavam de voltar. Código privado.
 *Next.js, Prisma, PostgreSQL, Docker, Caddy*
 
+<details><summary>Ver funcionando</summary>
+
+![Integra Teens: indicadores, funil, organograma e presença, com dados fictícios](img/integra-teens.gif)
+
+</details>
+
 ### Inscrição do Acampamento TeensIBP
-Sistema de inscrição do acampamento anual do ministério, do banco de dados ao deploy, com formulário em etapas, controle de pagamentos via Pix e envio de e-mails em fila. Código privado.
+O acampamento era organizado em papel, WhatsApp e planilha. Virou um sistema de inscrição, do banco de dados ao deploy, com formulário em etapas, controle de pagamentos via Pix e envio de e-mails em fila. Código privado.
 *Bun, React, Vite, Hono, PostgreSQL, Drizzle, Brevo*
+
+<details><summary>Ver funcionando</summary>
+
+![Acampamento TeensIBP: painel, inscrições, pagamentos e caixa, com dados fictícios](img/acampamento.gif)
+
+</details>
 
 ---
 
