@@ -37,7 +37,6 @@ Também uso Hono, Drizzle, Zod, Better Auth, pgvector, Amazon Bedrock, Claude, O
 ### Hubble HR Systems · Analista de Desenvolvimento de Software
 *mar/2026 até hoje*
 
-- Criei um agente que avalia entrevistas. Ele lê a transcrição, acha o trecho que responde a cada pergunta, diz se atende, atende em parte ou não atende e dá a nota, sempre igual para a mesma entrevista. O recrutador revisa e corrige. Treinei em PyTorch, converti para ONNX e roda em AWS Lambda.
 - Construí a plataforma de suporte da empresa, que substituiu o Zendesk. Ela mostra o contexto de cada chamado, abre tickets a partir de um e-mail e tem regras de automação.
 - Cuido da infraestrutura na AWS (ECS, S3, RDS, load balancer) com Docker, em ambientes de beta e produção, com logs no CloudWatch e New Relic.
 - Criei um sistema de recomendação de vagas com embeddings no PostgreSQL (pgvector) e a leitura de currículos em PDF com Claude, pelo Amazon Bedrock.
